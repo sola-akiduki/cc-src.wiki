@@ -1,1 +1,1 @@
-Welcome to the cc-src wiki!
+<h2>index</h2>
