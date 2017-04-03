@@ -1,1 +1,1 @@
-Welcome to the cc-src wiki!
+<h2>関数</h2>
