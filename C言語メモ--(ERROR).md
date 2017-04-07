@@ -2,4 +2,5 @@
 <h3>・悲しみを背負った何か・・・<br></h3>
 - セグメンテーション違反です (コアダンプ)<br>ฅ(´-ω-`)ฅ<br><br>
 - error: too few arguments to function ‘関数’<br>
-google翻訳だとちょっと辛辣「'関数'の引数が少なすぎる」
+google翻訳だとちょっと辛辣「'関数'の引数が少なすぎる」<br><br>
+- warning: assignment makes pointer from integer without a cast
