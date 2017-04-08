@@ -3,4 +3,6 @@
 - セグメンテーション違反です (コアダンプ)<br>ฅ(´-ω-`)ฅ<br><br>
 - error: too few arguments to function ‘関数’<br>
 google翻訳だとちょっと辛辣「'関数'の引数が少なすぎる」<br><br>
+- error: too many arguments to function ‘関数’<br>
+「'関数'の引数が多すぎる」<br><br>
 - warning: assignment makes pointer from integer without a cast<br>ฅ(ᵕ ω ᵕ)ฅ
