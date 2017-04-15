@@ -6,3 +6,5 @@ google翻訳だとちょっと辛辣「'関数'の引数が少なすぎる」<br
 - error: too many arguments to function ‘関数’<br>
 「'関数'の引数が多すぎる」<br><hr>
 - warning: assignment makes pointer from integer without a cast<br>ฅ(ᵕ ω ᵕ)ฅ<br><hr>
+- undefined reference to `main'<br>
+main関数がなかったり、mianになっていたりとか・・・<br><hr>
