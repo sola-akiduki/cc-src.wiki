@@ -8,4 +8,4 @@
 <h3>・sprintf関数<br></h3>
 -<br><hr>
 <h3>・strcat関数<br></h3>
-文字列を連結する
+文字列を連結する<br><hr>
