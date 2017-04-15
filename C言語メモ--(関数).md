@@ -7,5 +7,5 @@
 キーボードから数値を入力する<br><hr>
 <h3>・sprintf 関数<br></h3>
 -<br><hr>
-<h3>・strcat 関数(string.h)<br></h3>
+<h3>・strcat 関数<br></h3>
 文字列を連結する<br><hr>
