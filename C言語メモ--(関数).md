@@ -5,6 +5,7 @@
 画面に文字列を表示する<br><hr>
 <h3>・scanf 関数<br></h3>
 キーボードから数値を入力する<br><hr>
+えっ、visual studioってscanf怒られるのΣ（・□・；） scanf_sで通った
 <h3>・sprintf 関数<br></h3>
 -<br><hr>
 <h3>・strcat 関数<br></h3>
