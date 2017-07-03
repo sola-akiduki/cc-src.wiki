@@ -11,6 +11,6 @@
 <h3>・strcat 関数<br></h3>
 文字列を連結する<br><hr>
 <h3>・gets 関数<br></h3>
-これから<br><hr>
+怒られた・・・警告: 'gets'は廃止されました<br><hr>
 <h3>・fgets 関数<br></h3>
 これから<br><hr>
